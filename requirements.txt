@@ -1,0 +1,6 @@
+markdown
+xhtml2pdf
+beautifulsoup4
+pillow 
+matplotlib 
+reportlab
